@@ -28,4 +28,4 @@ Active members in China like ZTE, Huawei, and Sansi have been seen ready for pro
 
 	 Address：1908 Lynx Place. Ontario, CA91761 
 
-	 Website: [http://www.sansilighting.com](http://www.sansilighting.com)
+	 Website: http://www.sansilighting.com
