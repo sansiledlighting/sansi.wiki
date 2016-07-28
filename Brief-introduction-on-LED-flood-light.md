@@ -1,0 +1,5 @@
+[Led Flood lights](http://www.sansilighting.com/news/brief-introduction-on-led-flood-light.html) are classified into landscape lighting fixtures. LED flood lights can be defined as high-intensity, broad beamed artificial lights which are often used to illuminate outdoor areas and all types of building lighting. Normally, LED flood bulks are applied in playing fields while a sports event is being held during low light conditions.
+
+They can also be used during an outdoor environment where requires a lot of lighting. For example in a series of historical constructions,[LED flood lights](http://www.sansilighting.com/news/brief-introduction-on-led-flood-light.html) are largely used to present the glorious view at night.
+
+Sansi, a famous[LED flood lights manufacturer ](http://www.sansilighting.com/news/brief-introduction-on-led-flood-light.html) in China, has developed a new type of led flood lights with the aluminum body and patented heat sink design. It will surely subvert the tradition and lead the advance of led flood light. 
