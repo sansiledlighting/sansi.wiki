@@ -1,0 +1,10 @@
+[LED Industrial Lighting](http://www.sansilighting.com/news/introduction-to-sansi-canopy-light.html)are commonly used in gas stations, highway toll stations, factory buildings, plazas etc. To meet different lighting requirements, the [LED Industrial Lighting Fixtures](http://www.sansilighting.com/news/on-led-industrial-lights.html) are divided into many categories, including the ceiling type installed in factory buildings, gas stations, highway toll stations, and garden lighting applied mostly in plazas and inside of the facilities. 
+[LED Tower Light Suppliers](http://www.sansilighting.com/product/retrotower.html)
+
+Usually the common [Leading Lighting Supplier](http://www.sansilighting.com/news/characters-of-parking-lot-led-lights.html)are canopy light, high bay light, low bay light, wallpack light, etc. 
+
+Sansi is a [LED Lighting Manufacturer](http://www.sansilighting.com/news/introduction-to-sansi-canopy-light.html). In more than 20 years’ development, Sansi has grown into a leading lighting supplier in the LED industry. Sansi self-deveoped LED industrial lighting can be categorized into the square type, the bell-shaped type and the garden type. 
+[LED Retrofit Light](http://www.sansilighting.com/product/retrotower.html)
+
+Among those three types, the square [LED Industrial Lighting](http://www.sansilighting.com/news/on-led-industrial-lights.html) have the simplest structure, easy to install and maintain. Its power consumption is about 40% to 60% less than the traditional lamps. The bell-shaped light, is also called the [LED Industrial Lighting Fixtures](http://www.sansilighting.com/news/characters-of-parking-lot-led-lights.html). Inside the bell-shaped housing, it is coated with high efficient reflective material, and can reduce more than 50% of power consumption. The structure of garden light is chic and delicate, replacing the traditional garden lights with about 50% energy saving. 
+[ LED Light](http://www.sansilighting.com/product/retrotower.html)
