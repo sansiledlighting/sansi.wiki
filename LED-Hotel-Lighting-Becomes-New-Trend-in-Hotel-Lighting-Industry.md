@@ -1,0 +1,13 @@
+[LED Lighting](http://www.sansilighting.com/news/led-hotel-lighting-becomes-new-trend-in-hotel-lighting-industry.html) is a new form of lighting application. Based on [LED Light Source](http://www.sansilighting.com/news/three-advantages-of-sansi-led-tunnel-light.html), LED lighting is well noted for its environmentally-friendly effect. With outstanding performance in saving energy, LED lighting has been an inevitable trend for future lighting development. Under such circumstance, LED lights will definitely be widely applied globally, and LED hotel lighting is included. 
+
+[Tunnel Light](http://www.sansilighting.com/product/tunnellights.html)
+
+[LED Hotel Lighting](http://www.sansilighting.com/news/led-hotel-lighting-becomes-new-trend-in-hotel-lighting-industry.html) has rather distinctive features. Highly energy-saving; a close to 100% electric power conversion rate; with the same lighting effect, it can save more than 70% of energy than the traditional lighting source; LED has more than 100,000 hours service life and [LED Lighting](http://www.sansilighting.com/news/three-advantages-of-sansi-led-tunnel-light.html) has more than 50，000 hours service life; it is of high brightness and low quantity of heat, heat value of which is much lower than ordinary lighting product. LED is made of non-toxic materials, and won’t cause damage to the environment; once the glass mask is not needed, it can be recycled. 
+
+[Led Tunnel Light Price](http://www.sansilighting.com/product/tunnellights.html)
+
+Conventional hotel lighting is characterized by high energy consumption, short light source life and heavy maintenance work. 
+
+[Led Tunnel Light Manufacturers](http://www.sansilighting.com/product/tunnellights.html)
+
+Sansi[LED Light Source](http://www.sansilighting.com/news/led-hotel-lighting-becomes-new-trend-in-hotel-lighting-industry.html) include grille light, wallpack light, floor light, downlight, troffer light, flood light, etc. Sansi LED hotel lights are healthy and environmentally friend. There is no glaring light for these Sansi LED hotel light. Among these Sansi lights, many are patented technologies to achieve the best lighting effect. All Sansi[LED Hotel Lighting](http://www.sansilighting.com/news/three-advantages-of-sansi-led-tunnel-light.html)products adopt the imported chip material and is designed with patented heat sinking structure, making them stably working for years without limens depreciation.                                                          [Led Tunnel Light Suppliers](http://www.sansilighting.com/product/tunnellights.html)
