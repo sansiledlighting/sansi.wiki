@@ -1,0 +1,11 @@
+Incandescent light usually has a heat loss of 90%, while energy-saving light has severe light flicker and contains heavy metal Hg. By comparison, <a href="http://www.sansilighting.com/news/what-is-light-flicker-and-how-to-solve-it.html">LED light</a> is characterized by high lighting effect, long service life, good stability and reliability, making the best choice for household lighting. In recent years, LED lights is gradually taking the place of traditional lighting. But <a href="http://www.sansilighting.com/news/on-sansi-led-panel-light.html">LED lighting flicker</a> has become the biggest challenge to the long-term development of <a href="http://www.sansilighting.com/news/what-is-light-flicker-and-how-to-solve-it.html">LED lighting industry</a>. 
+<a href="http://www.sansilighting.com/product/speciallighting.html
+">Specialty Lighting Supply</a>
+
+
+The technical definition of <a href="http://www.sansilighting.com/news/on-sansi-led-panel-light.html">LED light flicker</a> is a phenomenon that the LED light fluctuates according to power supply frequency. For general, stroboscopic frequency is 50 times per second and it is difficult to distinguish via naked eye vision. Although light flicker cannot be visual perceived by naked eyes, our eyes need to constantly adjust with fluctuations. In the long term, it can cause symptoms such as visual fatigue, dizziness, headache, exhaustion of body and mind, threatening  health of body and mind.
+<a href="http://www.sansilighting.com/product/speciallighting.html
+">Specialty Lighting Sales</a>
+
+Sansi LED lighting, by adoption of advanced drive power supply, ensures high-power on the premise,  minimizes ripple coefficient, and removes the LED light flicker problem. <a href="http://www.sansilighting.com/news/what-is-light-flicker-and-how-to-solve-it.html">Sansi LED lighting</a> is much closer to natural light. The innovative design of Sansi LED lighting let the LED go into the thousands of families, and will continue to improve household lighting, and create a healthy new fashion, especially suitable for the elderly and children.                                    <a href="http://www.sansilighting.com/product/speciallighting.html
+">Surgical Lamp</a>
